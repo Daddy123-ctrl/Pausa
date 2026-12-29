@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configurar Pausa</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<div class="logo" aria-hidden="true"><i></i><i></i></div>
+<section id="puerta" hidden>
+<h1 id="titulo"></h1>
+<p id="ayuda"></p>
+<form id="formPin">
+<label for="pin">PIN</label>
+<input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off">
+<div id="grupoRepetir">
+<label for="repetir">Repite el PIN</label>
+<input id="repetir" type="password" inputmode="numeric" maxlength="8" autocomplete="off">
+</div>
+<button>Continuar</button>
+</form>
+<button id="omitir" class="secundario">Ahora no, usar modo personal</button>
+</section>
+<section id="panel" hidden>
+<h1>Tu Pausa</h1>
+<p id="estado"></p>
+<h2>Mi lista</h2>
+<form id="formAgregar" class="fila">
+<input id="nuevo" placeholder="ejemplo.com o palabra" aria-label="Sitio o palabra">
+<button>Agregar</button>
+</form>
+<p id="vacia">Aún no has agregado nada. La lista base sigue activa.</p>
+<ul id="lista"></ul>
+<button id="salir" class="secundario">Cerrar y pedir PIN</button>
+<button id="cambiar" class="secundario"></button>
+</section>
+<p id="mensaje" role="status"></p>
+</main>
+<script src="opciones.js"></script>
+</body>
+</html>

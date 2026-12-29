@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--fondo:#e4eeee;--tarjeta:#fff;--texto:#123038;--suave:#4f6b72;--borde:#cbdcde;--acento:#13727a;--sobre:#fff}
+@media(prefers-color-scheme:dark){:root{--fondo:#0b1c22;--tarjeta:#132c34;--texto:#e6f2f2;--suave:#9dbabf;--borde:#2a4a53;--acento:#86d3cf;--sobre:#08252a}}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:1.5rem;background:radial-gradient(circle at 50% 0,color-mix(in srgb,var(--acento) 22%,var(--fondo)),var(--fondo) 65%);color:var(--texto);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+main{width:100%;max-width:27rem;padding:2.25rem;background:var(--tarjeta);border:1px solid var(--borde);border-radius:24px;box-shadow:0 24px 60px #0003}
+.logo{width:56px;height:56px;margin:0 auto 1rem;border-radius:50%;background:var(--acento);display:flex;gap:7px;align-items:center;justify-content:center}
+.logo i{width:7px;height:22px;border-radius:4px;background:var(--sobre)}
+h1,h2{font-family:Georgia,serif;font-weight:400;text-align:center;margin:0 0 .4rem}
+h2{text-align:left;font-size:1.3rem;margin-top:1.75rem}
+p{color:var(--suave);text-align:center;margin:.4rem 0 1rem}
+label{display:block;margin-top:.75rem;font-weight:600}
+input,textarea,button{font:inherit;width:100%;padding:.75rem 1rem;border-radius:12px;border:1px solid var(--borde);background:transparent;color:inherit}
+input,textarea{margin-top:.3rem}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+button{margin-top:.75rem;border:0;background:var(--acento);color:var(--sobre);font-weight:600;cursor:pointer}
+button:hover{filter:brightness(1.1)}
+button:disabled{opacity:.4;cursor:wait}
+.secundario{background:transparent;color:var(--acento)}
+.fila{display:flex;gap:.5rem;align-items:flex-start}
+.fila button{width:auto;margin-top:.3rem}
+ul{list-style:none;padding:0;margin:1rem 0;display:flex;flex-wrap:wrap;gap:.5rem}
+li{display:flex;align-items:center;gap:.25rem;padding:.25rem .4rem .25rem .9rem;border:1px solid var(--borde);border-radius:99px}
+li button{width:auto;margin:0;padding:0 .5rem;background:transparent;color:var(--suave)}
+#tiempo{font:4.5rem Georgia,serif;text-align:center;color:var(--acento)}
+small{display:block;margin-top:1.25rem;text-align:center;color:var(--suave)}

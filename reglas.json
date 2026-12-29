@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/pausa.html"
+      }
+    },
+    "condition": {
+      "requestDomains": [
+        "pornhub.com",
+        "xvideos.com",
+        "xnxx.com",
+        "xhamster.com",
+        "redtube.com",
+        "youporn.com",
+        "tube8.com",
+        "spankbang.com",
+        "eporner.com",
+        "beeg.com",
+        "porn.com",
+        "youjizz.com",
+        "chaturbate.com",
+        "stripchat.com",
+        "bongacams.com",
+        "onlyfans.com",
+        "rule34.xxx",
+        "nhentai.net"
+      ],
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]
